@@ -32,3 +32,22 @@ Settings, Logging, and About (2026-07-07)
 - Update checker runs once on startup and checks
   github.com/TheCyberMate/InCracker for new releases; installs are
   verified against GitHub's published SHA-256 digest before running
+
+
+NOTE:
+==
+Some Anti-Viruses or EDRs might block the download of the exe file due to the packaging and not having an Signed Authority certificate. You can Download the zip file as a workaround.
+
+Please download the latest exe or zip version from the right side section "Releases", or use below direct links.
+
+Direct link to the exe is: 
+https://github.com/TheCyberMate/InCracker/releases/latest/download/InCrackerInstaller.exe
+
+Direct link to the zip is: 
+https://github.com/TheCyberMate/InCracker/releases/latest/download/InCrackerInstaller.zip
+
+
+
+
+
+InCracker |  © 2026 Fady Azzi  |  Password and Hash recovery tool
