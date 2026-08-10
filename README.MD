@@ -41,10 +41,10 @@ Some Anti-Viruses or EDRs might block the download of the exe file due to the pa
 Please download the latest exe or zip version from the right side section "Releases", or use below direct links.
 
 Direct link to the exe is: 
-https://github.com/TheCyberMate/InCracker/releases/latest/download/InCrackerInstaller.exe
+https://github.com/FadyAzzi/InCracker/releases/latest/download/InCrackerInstaller.exe
 
 Direct link to the zip is: 
-https://github.com/TheCyberMate/InCracker/releases/latest/download/InCrackerInstaller.zip
+https://github.com/FadyAzzi/InCracker/releases/latest/download/InCrackerInstaller.zip
 
 
 
