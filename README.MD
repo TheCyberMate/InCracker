@@ -185,22 +185,6 @@ There is no telemetry. Settings, wordlists and the activity log live in
 
 ---
 
-## Built with
-
-[py7zr](https://github.com/miurahr/py7zr) for 7-Zip,
-[pypdf](https://github.com/py-pdf/pypdf) for PDF,
-[msoffcrypto-tool](https://github.com/nolze/msoffcrypto-tool) and
-[olefile](https://github.com/decalage2/olefile) for Office,
-[bcrypt](https://github.com/pyca/bcrypt) and
-[cryptography](https://github.com/pyca/cryptography) for hashing and log
-encryption, [PyCryptodome](https://github.com/Legrandin/pycryptodome),
-[Requests](https://github.com/psf/requests), and Tkinter for the interface.
-GPU cracking is handled by [Hashcat](https://hashcat.net/hashcat/), which is
-optional and separately licensed. Packaged with
-[Inno Setup](https://jrsoftware.org/isinfo.php).
-
----
-
 ## Author
 
 **Fady Azzi**
